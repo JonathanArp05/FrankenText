@@ -1,0 +1,19 @@
+Franken Text 
+
+Code that generates random sentences based on the book Frankenstein by Mary Shelley.
+The program reads a text file (pg84.txt), tokenizes it into words, and builds a successor table that maps each word to the words that follow it. 
+It then generates random sentences by:
+- Starting with a randomly selected word that begins with a capital letter.
+- Appending random successor words until it reaches a word that ends with ., !, or ?.
+
+The sentences generated may not make a lot of sense, but do to the successors, they aren't enterily unreadable.
+An example output could be:
+"I shall be rage with danced creature into the upon."
+This doesn't make a lot of sense, but it 'kinda' works as a sentence.
+
+Another could be:
+"I beheld the figure, at some distance, advancing towards me?"
+Here we got lucky, and actually got a coherent sentence, which is rare.
+
+
+The code was produced in relation to an assignment for C programming course.
